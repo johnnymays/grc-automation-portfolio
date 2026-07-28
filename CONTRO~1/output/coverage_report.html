@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>NIST 800-53 Coverage Report</title>
+<style>
+ body { font-family: 'Segoe UI', Arial, sans-serif; margin: 24px; color: #2c3e50; }
+ h1 { margin-bottom: 0; } .sub { color: #7f8c8d; margin-top: 4px; }
+ .famrow { display: flex; align-items: center; gap: 12px; margin: 7px 0; }
+ .famname { width: 340px; font-size: 14px; }
+ .bar { flex: 1; height: 14px; background: #eee; border-radius: 7px; overflow: hidden; }
+ .fill { height: 100%; } .pct { width: 44px; font-size: 13px; text-align: right; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; margin-top: 18px; }
+ th, td { border-bottom: 1px solid #eee; padding: 7px 9px; text-align: left; vertical-align: top; }
+ th { background: #f7f8fa; }
+ .pill { color: #fff; border-radius: 10px; padding: 2px 8px; font-size: 11px; white-space: nowrap; }
+ h2 { margin-top: 30px; }
+</style></head><body>
+<h1>NIST 800-53 Control Coverage Report</h1>
+<p class="sub">Run date 2026-07-17 &middot; 30 baseline controls assessed &middot;
+14 fully covered &middot; 16 requiring attention</p>
+<h2>Coverage by control family</h2>
+<div class='famrow'><div class='famname'>Access Control (5 controls)</div><div class='bar'><div class='fill' style='width:80%;background:#27ae60'></div></div><div class='pct'>80%</div></div>
+<div class='famrow'><div class='famname'>Audit and Accountability (4 controls)</div><div class='bar'><div class='fill' style='width:25%;background:#c0392b'></div></div><div class='pct'>25%</div></div>
+<div class='famrow'><div class='famname'>Configuration Management (4 controls)</div><div class='bar'><div class='fill' style='width:75%;background:#e67e22'></div></div><div class='pct'>75%</div></div>
+<div class='famrow'><div class='famname'>Contingency Planning (2 controls)</div><div class='bar'><div class='fill' style='width:50%;background:#e67e22'></div></div><div class='pct'>50%</div></div>
+<div class='famrow'><div class='famname'>Identification and Authentication (3 controls)</div><div class='bar'><div class='fill' style='width:67%;background:#e67e22'></div></div><div class='pct'>67%</div></div>
+<div class='famrow'><div class='famname'>Incident Response (2 controls)</div><div class='bar'><div class='fill' style='width:0%;background:#c0392b'></div></div><div class='pct'>0%</div></div>
+<div class='famrow'><div class='famname'>Risk Assessment (2 controls)</div><div class='bar'><div class='fill' style='width:0%;background:#c0392b'></div></div><div class='pct'>0%</div></div>
+<div class='famrow'><div class='famname'>System and Communications Protection (4 controls)</div><div class='bar'><div class='fill' style='width:50%;background:#e67e22'></div></div><div class='pct'>50%</div></div>
+<div class='famrow'><div class='famname'>System and Information Integrity (3 controls)</div><div class='bar'><div class='fill' style='width:33%;background:#c0392b'></div></div><div class='pct'>33%</div></div>
+<div class='famrow'><div class='famname'>System and Services Acquisition (1 controls)</div><div class='bar'><div class='fill' style='width:0%;background:#c0392b'></div></div><div class='pct'>0%</div></div>
+
+<h2>Gap register (risk-ranked)</h2>
+<table><thead><tr><th>Verdict</th><th>Control</th><th>Title</th><th>Priority</th>
+<th>Risk</th><th>Mapped org controls</th><th>Detail</th></tr></thead>
+<tbody><tr><td><span class='pill' style='background:#c0392b'>UNMAPPED</span></td><td>RA-5</td><td>Vulnerability Monitoring and Scanning</td><td>High</td><td>15</td><td>-</td><td>No org control mapped to this baseline control</td></tr><tr><td><span class='pill' style='background:#c0392b'>UNMAPPED</span></td><td>SC-7</td><td>Boundary Protection</td><td>High</td><td>15</td><td>-</td><td>No org control mapped to this baseline control</td></tr><tr><td><span class='pill' style='background:#c0392b'>UNMAPPED</span></td><td>SC-28</td><td>Protection of Information at Rest</td><td>High</td><td>15</td><td>-</td><td>No org control mapped to this baseline control</td></tr><tr><td><span class='pill' style='background:#d35400'>NOT_OPERATING</span></td><td>SI-4</td><td>System Monitoring</td><td>High</td><td>12</td><td>ORG-SI-02</td><td>Mapped only to planned (not yet operating) org controls</td></tr><tr><td><span class='pill' style='background:#c0392b'>UNMAPPED</span></td><td>AU-9</td><td>Protection of Audit Information</td><td>Medium</td><td>10</td><td>-</td><td>No org control mapped to this baseline control</td></tr><tr><td><span class='pill' style='background:#c0392b'>UNMAPPED</span></td><td>CM-8</td><td>System Component Inventory</td><td>Medium</td><td>10</td><td>-</td><td>No org control mapped to this baseline control</td></tr><tr><td><span class='pill' style='background:#c0392b'>UNMAPPED</span></td><td>CP-10</td><td>System Recovery and Reconstitution</td><td>Medium</td><td>10</td><td>-</td><td>No org control mapped to this baseline control</td></tr><tr><td><span class='pill' style='background:#c0392b'>UNMAPPED</span></td><td>IA-4</td><td>Identifier Management</td><td>Medium</td><td>10</td><td>-</td><td>No org control mapped to this baseline control</td></tr><tr><td><span class='pill' style='background:#c0392b'>UNMAPPED</span></td><td>IR-6</td><td>Incident Reporting</td><td>Medium</td><td>10</td><td>-</td><td>No org control mapped to this baseline control</td></tr><tr><td><span class='pill' style='background:#c0392b'>UNMAPPED</span></td><td>SA-9</td><td>External System Services</td><td>Medium</td><td>10</td><td>-</td><td>No org control mapped to this baseline control</td></tr><tr><td><span class='pill' style='background:#c0392b'>UNMAPPED</span></td><td>SI-7</td><td>Software, Firmware, and Information Integrity</td><td>Medium</td><td>10</td><td>-</td><td>No org control mapped to this baseline control</td></tr><tr><td><span class='pill' style='background:#e67e22'>PARTIAL</span></td><td>AC-5</td><td>Separation of Duties</td><td>High</td><td>9</td><td>ORG-AC-03</td><td>Mapped only to partially implemented org controls</td></tr><tr><td><span class='pill' style='background:#e67e22'>PARTIAL</span></td><td>AU-6</td><td>Audit Record Review and Analysis</td><td>High</td><td>9</td><td>ORG-AU-02</td><td>Mapped only to partially implemented org controls</td></tr><tr><td><span class='pill' style='background:#f39c12'>EVIDENCE_GAP</span></td><td>IR-4</td><td>Incident Handling</td><td>High</td><td>6</td><td>ORG-IR-01</td><td>ORG-IR-01: no evidence reference</td></tr><tr><td><span class='pill' style='background:#f39c12'>EVIDENCE_GAP</span></td><td>RA-3</td><td>Risk Assessment</td><td>High</td><td>6</td><td>ORG-RA-01</td><td>ORG-RA-01: evidence 285 days old</td></tr><tr><td><span class='pill' style='background:#c0392b'>UNMAPPED</span></td><td>AU-11</td><td>Audit Record Retention</td><td>Low</td><td>5</td><td>-</td><td>No org control mapped to this baseline control</td></tr></tbody></table>
+</body></html>

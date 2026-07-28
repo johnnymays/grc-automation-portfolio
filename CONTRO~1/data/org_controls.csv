@@ -1,0 +1,16 @@
+org_control_id,description,mapped_800_53,implementation_status,evidence_ref,evidence_date,owner
+ORG-AC-01,Quarterly user access reviews across in-scope systems,AC-2;AC-6,Implemented,WP-2026-Q2-UAR,2026-06-30,IT Security
+ORG-AC-02,Role-based access provisioning with manager approval,AC-2;AC-3,Implemented,WP-2026-PROV,2026-05-15,IT Security
+ORG-AC-03,SoD conflict matrix enforced at provisioning,AC-5,Partial,WP-2025-SOD,2025-11-20,IT Security
+ORG-AC-04,VPN with MFA required for remote access,AC-17;IA-2,Implemented,WP-2026-VPN,2026-04-02,IT Operations
+ORG-AU-01,Centralized logging for in-scope financial systems,AU-2,Implemented,WP-2026-LOG,2026-06-01,IT Operations
+ORG-AU-02,Weekly review of privileged activity logs,AU-6,Partial,WP-2025-PRIVREV,2025-12-10,IT Security
+ORG-CM-01,Change advisory board approval for production changes,CM-3,Implemented,WP-2026-CAB,2026-06-20,IT Operations
+ORG-CM-02,Hardened baseline images for servers,CM-2;CM-6,Implemented,WP-2026-BASE,2026-03-11,IT Operations
+ORG-CP-01,Nightly backups with quarterly restore testing,CP-9,Implemented,WP-2026-BKP,2026-06-28,IT Operations
+ORG-IA-01,Password policy and credential rotation,IA-5,Implemented,WP-2026-PWD,2026-02-14,IT Security
+ORG-IR-01,Incident response plan with annual tabletop,IR-4,Implemented,,2026-01-30,CISO Office
+ORG-RA-01,Annual enterprise risk assessment,RA-3,Implemented,WP-2025-ERA,2025-10-05,CISO Office
+ORG-SC-01,TLS enforced for data in transit,SC-8;SC-13,Implemented,WP-2026-TLS,2026-05-22,Engineering
+ORG-SI-01,Monthly patch cycle with SLA tracking,SI-2,Implemented,WP-2026-PATCH,2026-07-01,IT Operations
+ORG-SI-02,EDR deployed to all endpoints,SI-4,Planned,,,IT Security

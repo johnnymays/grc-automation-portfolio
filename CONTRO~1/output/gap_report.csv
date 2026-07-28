@@ -1,0 +1,31 @@
+control_id,family,title,priority,verdict,risk_score,mapped_org_controls,detail
+RA-5,Risk Assessment,Vulnerability Monitoring and Scanning,High,UNMAPPED,15,-,No org control mapped to this baseline control
+SC-7,System and Communications Protection,Boundary Protection,High,UNMAPPED,15,-,No org control mapped to this baseline control
+SC-28,System and Communications Protection,Protection of Information at Rest,High,UNMAPPED,15,-,No org control mapped to this baseline control
+SI-4,System and Information Integrity,System Monitoring,High,NOT_OPERATING,12,ORG-SI-02,Mapped only to planned (not yet operating) org controls
+AU-9,Audit and Accountability,Protection of Audit Information,Medium,UNMAPPED,10,-,No org control mapped to this baseline control
+CM-8,Configuration Management,System Component Inventory,Medium,UNMAPPED,10,-,No org control mapped to this baseline control
+CP-10,Contingency Planning,System Recovery and Reconstitution,Medium,UNMAPPED,10,-,No org control mapped to this baseline control
+IA-4,Identification and Authentication,Identifier Management,Medium,UNMAPPED,10,-,No org control mapped to this baseline control
+IR-6,Incident Response,Incident Reporting,Medium,UNMAPPED,10,-,No org control mapped to this baseline control
+SA-9,System and Services Acquisition,External System Services,Medium,UNMAPPED,10,-,No org control mapped to this baseline control
+SI-7,System and Information Integrity,"Software, Firmware, and Information Integrity",Medium,UNMAPPED,10,-,No org control mapped to this baseline control
+AC-5,Access Control,Separation of Duties,High,PARTIAL,9,ORG-AC-03,Mapped only to partially implemented org controls
+AU-6,Audit and Accountability,Audit Record Review and Analysis,High,PARTIAL,9,ORG-AU-02,Mapped only to partially implemented org controls
+IR-4,Incident Response,Incident Handling,High,EVIDENCE_GAP,6,ORG-IR-01,ORG-IR-01: no evidence reference
+RA-3,Risk Assessment,Risk Assessment,High,EVIDENCE_GAP,6,ORG-RA-01,ORG-RA-01: evidence 285 days old
+AU-11,Audit and Accountability,Audit Record Retention,Low,UNMAPPED,5,-,No org control mapped to this baseline control
+AC-2,Access Control,Account Management,High,COVERED,0,ORG-AC-01;ORG-AC-02,Implemented with current evidence
+AC-3,Access Control,Access Enforcement,High,COVERED,0,ORG-AC-02,Implemented with current evidence
+AC-6,Access Control,Least Privilege,High,COVERED,0,ORG-AC-01,Implemented with current evidence
+AC-17,Access Control,Remote Access,Medium,COVERED,0,ORG-AC-04,Implemented with current evidence
+AU-2,Audit and Accountability,Event Logging,High,COVERED,0,ORG-AU-01,Implemented with current evidence
+CM-2,Configuration Management,Baseline Configuration,High,COVERED,0,ORG-CM-02,Implemented with current evidence
+CM-3,Configuration Management,Configuration Change Control,High,COVERED,0,ORG-CM-01,Implemented with current evidence
+CM-6,Configuration Management,Configuration Settings,Medium,COVERED,0,ORG-CM-02,Implemented with current evidence
+CP-9,Contingency Planning,System Backup,High,COVERED,0,ORG-CP-01,Implemented with current evidence
+IA-2,Identification and Authentication,User Identification and Authentication,High,COVERED,0,ORG-AC-04,Implemented with current evidence
+IA-5,Identification and Authentication,Authenticator Management,High,COVERED,0,ORG-IA-01,Implemented with current evidence
+SC-8,System and Communications Protection,Transmission Confidentiality and Integrity,Medium,COVERED,0,ORG-SC-01,Implemented with current evidence
+SC-13,System and Communications Protection,Cryptographic Protection,High,COVERED,0,ORG-SC-01,Implemented with current evidence
+SI-2,System and Information Integrity,Flaw Remediation,High,COVERED,0,ORG-SI-01,Implemented with current evidence

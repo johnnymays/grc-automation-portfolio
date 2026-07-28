@@ -1,0 +1,31 @@
+control_id,family,title,priority
+AC-2,Access Control,Account Management,High
+AC-3,Access Control,Access Enforcement,High
+AC-5,Access Control,Separation of Duties,High
+AC-6,Access Control,Least Privilege,High
+AC-17,Access Control,Remote Access,Medium
+AU-2,Audit and Accountability,Event Logging,High
+AU-6,Audit and Accountability,Audit Record Review and Analysis,High
+AU-9,Audit and Accountability,Protection of Audit Information,Medium
+AU-11,Audit and Accountability,Audit Record Retention,Low
+CM-2,Configuration Management,Baseline Configuration,High
+CM-3,Configuration Management,Configuration Change Control,High
+CM-6,Configuration Management,Configuration Settings,Medium
+CM-8,Configuration Management,System Component Inventory,Medium
+CP-9,Contingency Planning,System Backup,High
+CP-10,Contingency Planning,System Recovery and Reconstitution,Medium
+IA-2,Identification and Authentication,User Identification and Authentication,High
+IA-4,Identification and Authentication,Identifier Management,Medium
+IA-5,Identification and Authentication,Authenticator Management,High
+IR-4,Incident Response,Incident Handling,High
+IR-6,Incident Response,Incident Reporting,Medium
+RA-3,Risk Assessment,Risk Assessment,High
+RA-5,Risk Assessment,Vulnerability Monitoring and Scanning,High
+SA-9,System and Services Acquisition,External System Services,Medium
+SC-7,System and Communications Protection,Boundary Protection,High
+SC-8,System and Communications Protection,Transmission Confidentiality and Integrity,Medium
+SC-13,System and Communications Protection,Cryptographic Protection,High
+SC-28,System and Communications Protection,Protection of Information at Rest,High
+SI-2,System and Information Integrity,Flaw Remediation,High
+SI-4,System and Information Integrity,System Monitoring,High
+SI-7,System and Information Integrity,"Software, Firmware, and Information Integrity",Medium
